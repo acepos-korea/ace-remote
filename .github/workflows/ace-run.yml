@@ -1,0 +1,9 @@
+name: ACE REMOTE Build
+on:
+  push:
+    branches: [ace-dev]
+jobs:
+  build:
+    uses: ./.github/workflows/ace-build.yml
+    with:
+      upload-artifact: false
